@@ -1,2 +1,1 @@
-# Lab-1-Threats-Vulnerabilities
-Lab 1: Threats vs. Vulnerabilities
+# LAB-1-UNTIL-6
