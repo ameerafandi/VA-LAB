@@ -36,6 +36,8 @@ I used the information collected from the previous steps to investigate user acc
 6. Maintaining Access
 Maintaining access means keeping access to a system after successfully entering it.
 In this stage, I learned how attackers may try to keep access to a system for future use. This can be a security risk if the system is not properly monitored.
+
+images here : https://github.com/ameerafandi/WEEK3-SYSTEM-HACKING.git
  
  
  
