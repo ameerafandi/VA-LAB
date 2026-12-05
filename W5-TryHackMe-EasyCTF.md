@@ -53,5 +53,7 @@ Throughout this lab, I learned how to connect my Linux machine to the TryHackMe 
 
 7. Conclusion
 In conclusion, the TryHackMe EasyCTF lab improved my understanding of vulnerability assessment and ethical penetration testing. I gained practical experience using Linux, OpenVPN, Nmap and Vim. I also learned how to establish a VPN connection, investigate network services and understand security weaknesses. All testing was performed within the authorised TryHackMe environment.
+
+image here https://github.com/ameerafandi/TRYHACKME-VULNERABLEMACHINE.git
  
  
